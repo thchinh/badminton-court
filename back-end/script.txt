@@ -1,0 +1,1 @@
+docker run -d --name my-postgres -e POSTGRES_PASSWORD=chinh123 -e POSTGRES_USER=admin -e POSTGRES_DB=badminton-court -p 5432:5432 postgres:18
